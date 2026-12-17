@@ -1,5 +1,9 @@
 # mis561-portfolio
-Portfolio of projects from my Data Visualization course. This will include the completion of assignments in Excel, Tableau, PowerBI through DataCamp, Adobe Express, and various AI tools.
+**About Me**
+Adian Duarte
+Aspiring Business Analyst | Business Analytics Student, University of Arizona<br><br>
+I’m interested in using data to understand business performance and support decisions. I enjoy working through the full analysis process, from organizing and exploring data to communicating the findings in a way others can use.<br><br>
+[LinkedIn](linkedin.com/in/adian-duarte) - [Tableau Public](https://public.tableau.com/app/profile/adian.duarte/vizzes)<br><br><br>
 
 Initial E-Commerce Profitability Analysis, Develop a basic profitability set of dashboards and explain your design, [A link to my published Tableau workbook](https://public.tableau.com/app/profile/adian.duarte/viz/AdvancinginExcelandTableau/ExploratoryDash#2), If I were doing this again I would have looked into a a variable that explains the profit margin over a period of time for each subcategory and given myself more time to complete it.
 
