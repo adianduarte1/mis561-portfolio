@@ -7,7 +7,7 @@ I’m interested in using data to understand business performance and support de
 
 
 ## Featured Work<br><br>
-### Put Tables on the margin recovery plan: −8.46% profit margin<br><br>
+### Put Tables on the margin recovery plan: − 8.46% profit margin<br><br>
 **Client:** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** Which product subcategory should be placed on next fiscal year’s margin recovery plan?<br>
 **Recommendation:** Prioritize Tables. Its −8.46% profit margin was the lowest of any subcategory.<br>
 **Built with:** Tableau (relationships, parameters, navigation buttons), Excel <br>
@@ -30,11 +30,11 @@ I’m interested in using data to understand business performance and support de
 
 
 ## More Work<br><br>
-[**Account Profitability and Service Tiers**](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2_17900429598650/AccountPortfolioDashboard) — Built Tableau dashboards to compare account profitability across service tiers.<br>
+[**Account Profitability and Service Tiers**](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2_17900429598650/AccountPortfolioDashboard) - Built Tableau dashboards to compare account profitability across service tiers.<br>
 [**Geographic Sales Analysis**](https://public.tableau.com/views/PowerBITrainingCertifications_17906508439020/PowerBIStory) - Used a Power BI location hierarchy to explore sales by city and state or province.<br>
 [**Introduction to DAX in Power BI**](https://public.tableau.com/views/PowerBITrainingCertifications_17906508439020/PowerBIStory) - Calculated order-level margins in Excel and explained how a DAX measure could update overall margin when filtering by tier or segment.<br>
 [**Data Visualization in Power BI**](https://public.tableau.com/views/PowerBITrainingCertifications_17906508439020/PowerBIStory) - Compared profit margins across product subcategories and used DAX to calculate days from order to delivery.<br>
-[**Brand Standard Application in Tableau**](https://public.tableau.com/app/profile/adian.duarte/viz/DataPlusMovies2000-2023_17954877050340/DataMoviesIMDBDashboard#1) — Rebranded an IMDb dashboard and created a brief to help an advertising executive choose genres for next year’s pitch.<br>
+[**Brand Standard Application in Tableau**](https://public.tableau.com/app/profile/adian.duarte/viz/DataPlusMovies2000-2023_17954877050340/DataMoviesIMDBDashboard#1) - Rebranded an IMDb dashboard and created a brief to help an advertising executive choose genres for next year’s pitch.<br>
 [**Data Storytelling Work Sample (PDF)**](https://github.com/adianduarte1/mis561-portfolio/blob/main/adobe/duarte-data-storytelling.pdf) - Designed a visual brief recommending early replacement of 440 non-contactless cards at an estimated cost of $3,520. [Adobe Express version](https://new.express.adobe.com/id/urn:aaid:sc:VA6C2:43cede3c-9a43-5a88-897b-d0ab56726f24?accept=true&invite=true&promoid=Z2G1FQKR&mv=other)<br>
 [**Product Pitch (PDF)**](https://github.com/adianduarte1/mis561-portfolio/blob/main/adobe/duarte-product-pitch..pdf) - Pitched a four-week review to determine whether early card replacement could bring tap-to-pay to customers sooner at a cost the bank could justify. [Adobe Express version](https://new.express.adobe.com/id/urn:aaid:sc:VA6C2:ea4c6be9-7229-4554-aec5-0c1e64e58590?accept=true&invite=true&promoid=Z2G1FQKR&mv=other)<br><br>
 
