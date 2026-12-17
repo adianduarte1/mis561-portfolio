@@ -1,24 +1,24 @@
 # mis561-portfolio
-**About Me**
+### About Me
 Adian Duarte<br>
 Aspiring Data Analyst | Business Analytics Student, University of Arizona<br>
 I’m interested in using data to understand business performance and support decisions. I enjoy working through the full analysis process, from organizing and exploring data to communicating the findings in a way others can use.<br>
-[LinkedIn](linkedin.com/in/adian-duarte) | [Tableau Public](https://public.tableau.com/app/profile/adian.duarte/vizzes)<br><br><br>
+[LinkedIn](linkedin.com/in/adian-duarte) | [Tableau Public](https://public.tableau.com/app/profile/adian.duarte/vizzes)<br><br>
 
-**Featured Work**<br><br>
-### Put Tables on the margin recovery plan: −8.46% profit margin<br><br>
+### Featured Work**<br><br>
+## Put Tables on the margin recovery plan: −8.46% profit margin<br><br>
 **Client:** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** Which product subcategory should be placed on next fiscal year’s margin recovery plan?<br>
 **Recommendation:** Prioritize Tables. Its −8.46% profit margin was the lowest of any subcategory.<br>
 **Built with:** Excel and Tableau<br>
 **What I’d do differently:** I’d set aside more time to examine how profit margins change over time for each subcategory and look for factors that explain those changes.<br>
-[View the E-Commerce Profitability dashboard on Tableau Public](https://public.tableau.com/app/profile/adian.duarte/viz/AdvancinginExcelandTableau/ExploratoryDash#2)<br><br><br>
+[View the E-Commerce Profitability dashboard on Tableau Public](https://public.tableau.com/app/profile/adian.duarte/viz/AdvancinginExcelandTableau/ExploratoryDash#2)<br><br>
 
 ### Replace 440 non-contactless cards early for an estimated $3,520<br><br>
 **Client:** Bear Down Bank · **For:** Renee Castillo, Director of Card Operations · **Decision:** Which non-contactless cards should the bank replace early, how many belong in the batch, and what will it cost?<br>
 **Recommendation:** Replace 440 non-contactless cards that expire more than six months out. The batch would cost an estimated $3,520 at about $8 per card.<br>
 **Built with:** Tableau<br>
 **What I’d do differently:** I’d spend more time comparing chart types for the explanatory dashboard.<br>
-[View the Contactless Readiness dashboard on Tableau Public](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17923903795600/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)<br><br><br>
+[View the Contactless Readiness dashboard on Tableau Public](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17923903795600/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)<br><br>
 
 ### Pilot Wildcat Rewards in Texas and Colorado: 81 customers qualify<br><br>
 **Client:** Bear Down Bank · **For:** Jordan Ellis, VP of Card Growth · **Decision:** Which group should receive the pilot mailing, and how many customers qualify under Credit Risk’s guardrails at the approved FICO cutoff of 670?<br>
