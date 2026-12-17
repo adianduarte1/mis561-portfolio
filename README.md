@@ -3,7 +3,7 @@
 Adian Duarte<br>
 Aspiring Data Analyst | Business Analytics Student, University of Arizona<br>
 I’m interested in using data to understand business performance and support decisions. I enjoy working through the full analysis process, from organizing and exploring data to communicating the findings in a way others can use.<br>
-[LinkedIn](linkedin.com/in/adian-duarte) · [Tableau Public](https://public.tableau.com/app/profile/adian.duarte/vizzes)<br><br>
+[LinkedIn](https://linkedin.com/in/adian-duarte) · [Tableau Public](https://public.tableau.com/app/profile/adian.duarte/vizzes)<br><br>
 
 
 ## Featured Work<br><br>
