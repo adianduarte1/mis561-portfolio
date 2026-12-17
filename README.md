@@ -31,7 +31,7 @@ I’m interested in using data to understand business performance and support de
 
 ## More Work<br><br>
 [**Account Profitability and Service Tiers**](https://public.tableau.com/views/AdvancinginExcelandTableau-Pt_2_17900429598650/AccountPortfolioDashboard) — Built Tableau dashboards to compare account profitability across service tiers.<br>
-[**MIS 561: Geographic Sales Analysis**](https://public.tableau.com/views/PowerBITrainingCertifications_17906508439020/PowerBIStory) — Used a Power BI location hierarchy to explore sales by city and state or province.<br>
+[**Geographic Sales Analysis**](https://public.tableau.com/views/PowerBITrainingCertifications_17906508439020/PowerBIStory) — Used a Power BI location hierarchy to explore sales by city and state or province.<br>
 [**Introduction to DAX in Power BI**](https://public.tableau.com/views/PowerBITrainingCertifications_17906508439020/PowerBIStory) — Calculated order-level margins in Excel and explained how a DAX measure could update overall margin when filtering by tier or segment.<br>
 [**Data Visualization in Power BI**](https://public.tableau.com/views/PowerBITrainingCertifications_17906508439020/PowerBIStory) — Compared profit margins across product subcategories and used DAX to calculate days from order to delivery.<br>
 [**Brand Standard Application in Tableau**](https://public.tableau.com/app/profile/adian.duarte/viz/DataPlusMovies2000-2023_17954877050340/DataMoviesIMDBDashboard#1) — Rebranded an IMDb dashboard and created a brief to help an advertising executive choose genres for next year’s pitch.<br>
