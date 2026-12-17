@@ -47,4 +47,4 @@ I’m interested in using data to understand business performance and support de
 
 ## How I Use AI<br><br>
 I use AI to brainstorm chart options and refine how I communicate my findings. I verify calculations against the source data, interpret the results myself, and take responsibility for the final recommendations.<br>
-[View my AI acknowledgments](./ai/)
+[View my AI work](./ai/)
