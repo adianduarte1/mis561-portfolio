@@ -40,9 +40,9 @@ I’m interested in using data to understand business performance and support de
 
 
 ## Training and Credentials<br><br>
-[**DataCamp — Introduction to Power BI**]([./powerbi/](https://github.com/adianduarte1/mis561-portfolio/blob/main/powerbi/Data%20Visualization%20in%20Power%20BI%20Certificate.png)<br>
-[**DataCamp — Introduction to DAX in Power BI**](./powerbi/)<br>
-[**DataCamp — Data Visualization in Power BI**](./powerbi/)<br><br>
+[**DataCamp — Introduction to Power BI**](https://github.com/adianduarte1/mis561-portfolio/blob/main/powerbi/Introduction%20to%20Power%20BI%20Certificate.pdf)<br>
+[**DataCamp — Introduction to DAX in Power BI**](https://github.com/adianduarte1/mis561-portfolio/blob/main/powerbi/Introduction%20to%20DAX%20in%20Power%20BI.png)<br>
+[**DataCamp — Data Visualization in Power BI**](https://github.com/adianduarte1/mis561-portfolio/blob/main/powerbi/Data%20Visualization%20in%20Power%20BI%20Certificate.png)<br><br>
 
 
 ## How I Use AI<br><br>
