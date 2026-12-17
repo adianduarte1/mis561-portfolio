@@ -39,6 +39,12 @@ I’m interested in using data to understand business performance and support de
 [**Product Pitch (PDF)**](https://github.com/adianduarte1/mis561-portfolio/blob/main/adobe/duarte-product-pitch..pdf) — Pitched a four-week review to determine whether early card replacement could bring tap-to-pay to customers sooner at a cost the bank could justify. [Adobe Express version](https://new.express.adobe.com/id/urn:aaid:sc:VA6C2:ea4c6be9-7229-4554-aec5-0c1e64e58590?accept=true&invite=true&promoid=Z2G1FQKR&mv=other)<br><br>
 
 
+## Training and Credentials<br><br>
+[**DataCamp — Introduction to Power BI**](./powerbi/)<br>
+[**DataCamp — Introduction to DAX in Power BI**](./powerbi/)<br>
+[**DataCamp — Data Visualization in Power BI**](./powerbi/)<br><br>
+
+
 ## How I Use AI<br><br>
 I use AI to brainstorm chart options and refine how I communicate my findings. I verify calculations against the source data, interpret the results myself, and take responsibility for the final recommendations.<br>
 [View my AI acknowledgments](./ai/)
